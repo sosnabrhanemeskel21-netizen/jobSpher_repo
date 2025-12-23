@@ -25,12 +25,12 @@ public class Application {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     
-    @Column(nullable = false)
+//    @Column(nullable = false)
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "job_id", nullable = false)
     private Job job;
     
-    @Column(nullable = false)
+//    @Column(nullable = false)
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "job_seeker_id", nullable = false)
     private User jobSeeker;
@@ -50,7 +50,8 @@ public class Application {
     
     @Column(nullable = false)
     private LocalDateTime appliedAt;
-    
+
+    @Column(nullable = false)
     private LocalDateTime updatedAt;
     
     @PrePersist

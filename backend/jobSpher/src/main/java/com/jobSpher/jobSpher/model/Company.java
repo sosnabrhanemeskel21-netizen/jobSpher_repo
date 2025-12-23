@@ -40,7 +40,7 @@ public class Company {
     
     private String phoneNumber;
     
-    @Column(nullable = false)
+//    @Column(nullable = false)
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "employer_id", nullable = false)
     private User employer;

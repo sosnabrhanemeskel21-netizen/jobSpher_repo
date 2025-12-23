@@ -52,7 +52,7 @@ public class Job {
     @Column(columnDefinition = "TEXT")
     private String responsibilities;
     
-    @Column(nullable = false)
+//    @Column(nullable = false)
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "company_id", nullable = false)
     private Company company;
