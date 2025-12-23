@@ -1,0 +1,30 @@
+# Global
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+
+# Maven / Java
+backend/jobSpher/target/
+backend/jobSpher/.mvn/
+backend/jobSpher/mvnw*
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# OS / misc
+*.iml
+*.class
+*.jar
+*.war
+*.ear
+
+
